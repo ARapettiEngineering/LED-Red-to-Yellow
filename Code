@@ -1,0 +1,16 @@
+int LEDpin = 11;          // connects Yellw LED pin to pin 11 (PWM pin)
+int LEDpin1 = 12;          // connects  Red LED pin to pin 11 (PWM pin)
+int color = 0;
+void setup(void) {
+  Serial.begin(9600);   
+}
+ 
+void loop(void) {
+  Serial.print("Yellow = "); //prints "Analog reading"
+  Serial.print(color); 
+  color+=1; //Adds the voltage using PWM to the yellow pin
+    analogWrite(LEDpin, color); //Adds Yellow To The LED
+    analogWrite(LEDpin1, 255); //Sets LED to red for start
+
+  delay(1); //Adds delay for longer fade time
+}
