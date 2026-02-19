@@ -1,6 +1,6 @@
 int LEDpin = 11;          // connects Yellw LED pin to pin 11 (PWM pin)
 int LEDpin1 = 12;          // connects  Red LED pin to pin 11 (PWM pin)
-int color = 0;
+int color = 0; //Starts Yellow pin at 0
 void setup(void) {
   Serial.begin(9600);   
 }
